@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aprendendo CSS</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Guia de Layout com CSS</h1>
+        <p>Entenda como margin, padding, border e imagens ajudam a construir páginas mais organizadas.</p>
+    </header>
+
+    <nav>
+        <a href="#introducao">Introdução</a>
+        <a href="#boxmodel">Box Model</a>
+        <a href="#imagem">Imagens</a>
+        <a href="#resumo">Resumo</a>
+    </nav>
+
+    <main>
+
+        <section id="introducao">
+            <h2>Introdução</h2>
+
+            <p>
+                Depois de aprender a criar a estrutura de uma página HTML, chegou o momento de melhorar sua aparência utilizando CSS.
+                Pequenos ajustes de espaçamento fazem grande diferença na organização e na leitura do conteúdo.
+            </p>
+
+            <p>
+                Nesta página você conhecerá propriedades bastante utilizadas no desenvolvimento web, como
+                <strong>margin</strong>, <strong>padding</strong>,
+                <strong>border</strong> e <strong>max-width</strong>, além de aprender como inserir imagens corretamente utilizando a tag
+                <code>&lt;img&gt;</code>.
+            </p>
+        </section>
+
+        <section id="boxmodel">
+
+            <h2>O que é o Box Model?</h2>
+
+            <div class="card">
+                <h3>Margin</h3>
+                <p>
+                    Define o espaço externo do elemento, afastando-o dos demais componentes da página.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>Padding</h3>
+                <p>
+                    Cria um espaço interno entre o conteúdo e a borda do elemento.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>Border</h3>
+                <p>
+                    É a linha que envolve o elemento, ajudando a delimitar sua área.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>Max-width</h3>
+                <p>
+                    Limita a largura máxima do conteúdo para melhorar a leitura em telas maiores.
+                </p>
+            </div>
+
+        </section>
+
+        <section id="imagem">
+
+            <h2>Inserindo imagens</h2>
+
+            
+            <p>
+                A tag <strong>&lt;img&gt;</strong> permite adicionar imagens ao site.
+                O atributo <strong>src</strong> indica onde a imagem está localizada, enquanto o atributo
+                <strong>alt</strong> fornece uma descrição importante para acessibilidade.
+            </p>
+
+            <pre>
+
+            </pre>
+
+        </section>
+
+        <section id="resumo">
+
+            <h2>Resumo</h2>
+
+            <ul>
+                <li>Margin cria espaço externo.</li>
+                <li>Padding cria espaço interno.</li>
+                <li>Border desenha uma borda.</li>
+                <li>Max-width controla a largura.</li>
+                <li>Alt melhora a acessibilidade.</li>
+            </ul>
+
+            <button id="botao">Clique aqui</button>
+
+            <p id="mensagem"></p>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Desenvolvido para fins educacionais.</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
